@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Zee 🎂</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@600&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+        :root {
+            --primary-pink: #ff3399;
+            --deep-pink: #ff0077;
+            --bg-pink: #ffe6f0;
+            --letter-bg: #fffaf0;
+        }
+
+        body {
+            background-color: var(--bg-pink);
+            text-align: center;
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding-bottom: 50px;
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            color: var(--deep-pink);
+            font-size: 2.8rem;
+            margin-top: 30px;
+            text-shadow: 2px 2px 0 #fff;
+        }
+
+        .cake-container {
+            position: relative;
+            width: 200px;
+            height: 180px;
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .layer-bottom { width: 200px; height: 60px; background: #ff99cc; border-radius: 10px; border-bottom: 5px solid #e68aaf; z-index: 1; }
+        .layer-top    { width: 160px; height: 50px; background: #ff66b2; border-radius: 10px; border-bottom: 5px solid #d45594; margin-bottom: -5px; z-index: 2; }
+        .candle { width: 12px; height: 45px; background: repeating-linear-gradient(45deg, #fff, #fff 5px, #ff99cc 5px, #ff99cc 10px); border-radius: 2px; margin-bottom: -2px; z-index: 3; }
+
+        .flame {
+            width: 18px; height: 26px;
+            background: radial-gradient(circle at bottom, #fff700, #ff8800, #ff4400);
+            border-radius: 50% 50% 20% 20%; margin-bottom: 5px;
+            animation: flicker 0.1s infinite alternate;
+            filter: blur(1px); box-shadow: 0 0 20px rgba(255, 165, 0, 0.6); z-index: 4;
+        }
+
+        @keyframes flicker { from { transform: scale(1); } to { transform: scale(1.1); } }
+
+        #letter-wrapper {
+            display: none;
+            max-width: 500px;
+            width: 90%;
+            margin-top: 40px;
+            background: var(--letter-bg);
+            padding: 40px;
+            border-radius: 5px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: left;
+            line-height: 1.6;
+            color: #444;
+            border: 1px solid #f0e6d2;
+            animation: slideUp 1s ease-out;
+            position: relative;
+        }
+
+        .letter-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem;
+            white-space: pre-wrap;
+        }
+
+        .letter-header { font-weight: bold; margin-bottom: 15px; display: block; font-size: 1.5rem; }
+        .letter-footer { margin-top: 25px; display: block; font-weight: bold; text-align: right; font-size: 1.4rem; }
+
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .controls { margin-top: 30px; }
+        .btn {
+            padding: 15px 35px; font-size: 1.1rem; font-weight: bold; border: none;
+            border-radius: 50px; cursor: pointer; box-shadow: 0 4px 15px rgba(255, 51, 153, 0.3);
+            transition: 0.3s;
+        }
+        .btn-start { background-color: var(--primary-pink); color: white; }
+        #resetBtn { display: none; background-color: #00ace6; color: white; margin-left: 10px; }
+
+    </style>
+</head>
+<body>
+
+    <h1>🎂 For Zee 🎂</h1>
+
+    <div class="cake-container">
+        <div id="flame" class="flame"></div>
+        <div class="candle"></div>
+        <div class="layer-top"></div>
+        <div class="layer-bottom"></div>
+    </div>
+
+    <div class="controls">
+        <button id="startBtn" class="btn btn-start" onclick="initAudio()">Blow the Candle 💨</button>
+        <button id="resetBtn" class="btn" onclick="resetApp()">Relight Candle 🕯️</button>
+    </div>
+
+    <div id="letter-wrapper">
+        <span class="letter-header">Dear Zee,</span>
+        <div class="letter-text">Happy Birthday love, this might feel like I made this just because were not okay but this is how I genuinely feel and what I want to happen. All of this might not capture your heart very well but I know damn well that you're gonna read this letter because you're curious about how i feel about you too. As much as I want to write you a letter, I wanna see you smile again.
+
+I’ve been looking forward 'till today, the very day my love was born. Looking back thinking about how we spent a lot of time together it really feels like forever. No matter how long it takes I will always be by your side, I won't let all those years go to waste. I want you to know that I'll be there for you at all the birthdays you'll ever have. I'm sorry for all the disappointments I've done before your day. I'm sorry to make you feel alone before your birthday I hope you'll feel better soon. I wanna make your birthday the day you won't ever forget. Why is it always like this? Whenever we hold an event it always starts with us arguing about something and then we just hangout like nothing happened. Still, I'm hoping that the both of us won't bare any animosity or contempt with each other.
+
+Even tho this day started bad then maybe we could make it better like we always do. We always figure things out and it always come out good and smooth and romantic at the end of the day. It's funny that I don't also even know how we always end up okay after being in fight with each other. I assure you that there is only one woman in my heart and it's you and I promise that I'll do my best to assure you and tell you every detail from now on. I Iove you so much love, good night and sleep well.</div>
+        <span class="letter-footer">Your beloved Dee</span>
+    </div>
+
+    <script>
+        let stream;
+        let animationFrameId;
+
+        async function initAudio() {
+            const startBtn = document.getElementById('startBtn');
+            try {
+                stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                if (audioContext.state === 'suspended') await audioContext.resume();
+
+                const source = audioContext.createMediaStreamSource(stream);
+                const analyser = audioContext.createAnalyser();
+                analyser.fftSize = 512;
+                source.connect(analyser);
+
+                const bufferLength = analyser.frequencyBinCount;
+                const dataArray = new Uint8Array(bufferLength);
+                startBtn.innerText = "Listening... Blow!";
+                startBtn.disabled = true;
+
+                const monitor = () => {
+                    if (!stream) return;
+                    analyser.getByteFrequencyData(dataArray);
+                    const averageVolume = dataArray.reduce((a, b) => a + b) / bufferLength;
+                    if (averageVolume > 55) {
+                        triggerSuccess();
+                    } else {
+                        animationFrameId = requestAnimationFrame(monitor);
+                    }
+                };
+                monitor();
+            } catch (err) {
+                alert("Please enable microphone access in your browser settings!");
+                startBtn.disabled = false;
+                startBtn.innerText = "Blow the Candle 💨";
+            }
+        }
+
+        function triggerSuccess() {
+            document.getElementById('flame').style.display = 'none';
+            document.getElementById('letter-wrapper').style.display = 'block';
+            document.getElementById('startBtn').style.display = 'none';
+            document.getElementById('resetBtn').style.display = 'inline-block';
+            
+            confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+
+            if (stream) {
+                stream.getTracks().forEach(track => track.stop());
+                stream = null;
+            }
+            cancelAnimationFrame(animationFrameId);
+        }
+
+        function resetApp() {
+            document.getElementById('flame').style.display = 'block';
+            document.getElementById('letter-wrapper').style.display = 'none';
+            document.getElementById('resetBtn').style.display = 'none';
+            const startBtn = document.getElementById('startBtn');
+            startBtn.style.display = 'inline-block';
+            startBtn.disabled = false;
+            startBtn.innerText = "Blow the Candle 💨";
+        }
+    </script>
+</body>
+</html>
